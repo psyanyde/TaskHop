@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Completed today -->
+    <TextView
+        android:id="@+id/txtCompletedToday"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Completed Today: 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Completed lifetime -->
+    <TextView
+        android:id="@+id/txtCompletedLifetime"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Completed Lifetime: 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/txtCompletedToday"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Low energy -->
+    <TextView
+        android:id="@+id/txtEnergyLow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="🐢  Low Energy Tasks: 0"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/txtCompletedLifetime"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Medium energy -->
+    <TextView
+        android:id="@+id/txtEnergyMedium"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="💪  Medium Energy Tasks: 0"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/txtEnergyLow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- High energy -->
+    <TextView
+        android:id="@+id/txtEnergyHigh"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="🔥  High Energy Tasks: 0"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/txtEnergyMedium"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
